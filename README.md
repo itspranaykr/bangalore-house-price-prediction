@@ -3,7 +3,7 @@
 ## Live Demo
 
 🔗 Streamlit App:
-https://github.com/itspranaykr/bangalore-house-price-prediction.git
+https://bangalore-house-price-prediction-vxpw2hg74uqqn7g2numlhh.streamlit.app/
 
 ## GitHub Repository
 
